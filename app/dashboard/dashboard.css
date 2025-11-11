@@ -1,0 +1,25 @@
+.dashboard-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-user {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.dashboard-button {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 10px 24px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.dashboard-button:hover {
+  background-color: #b91c1c;
+}
